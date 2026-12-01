@@ -1,0 +1,20 @@
+# Локальные файлы переменных с секретами
+*.tfvars
+*.tfvars.json
+
+# Файлы состояния Terraform (в них тоже хранятся токены и приватные ключи!)
+*.tfstate
+*.tfstate.*
+
+# Локальный кэш провайдеров и модулей
+.terraform/
+.terraform.lock.hcl
+
+# Файлы планов и логов сбоев
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
